@@ -1,0 +1,55 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0"> <title>About Coffee Time</title> <style> *{ margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; } body{ background:#1b1410; color:white; } /* NAVBAR */ nav{ display:flex; justify-content:space-between; align-items:center; padding:20px 60px; background:#2b1d16; } .logo{ font-size:32px; font-weight:bold; color:#d9a066; } nav ul{ display:flex; list-style:none; } nav ul li{ margin-left:30px; } nav ul li a{ text-decoration:none; color:white; font-size:18px; transition:0.3s; } nav ul li a:hover{ color:#d9a066; } /* ABOUT SECTION */ .about{ padding:80px 50px; } .about h1{ text-align:center; font-size:55px; color:#d9a066; margin-bottom:50px; } .about-container{ display:flex; justify-content:center; align-items:center; gap:50px; flex-wrap:wrap; } .about-container img{ width:500px; border-radius:20px; box-shadow:0 5px 15px rgba(0,0,0,0.5); } .about-text{ max-width:500px; } .about-text h2{ font-size:40px; margin-bottom:20px; color:#d9a066; } .about-text p{ font-size:18px; line-height:1.8; color:#ddd; } /* FEATURES */ .features{ margin-top:80px; display:flex; justify-content:center; gap:30px; flex-wrap:wrap; } .feature-box{ background:#2b1d16; width:250px; padding:30px; text-align:center; border-radius:15px; transition:0.3s; box-shadow:0 5px 15px rgba(0,0,0,0.4); } .feature-box:hover{ transform:translateY(-10px); } .feature-box h3{ color:#d9a066; margin-bottom:15px; font-size:28px; } .feature-box p{ color:#ddd; line-height:1.6; } /* FOOTER */ footer{ background:#2b1d16; text-align:center; padding:20px; margin-top:60px; color:#ccc; } 
+@media(max-width:768px){
+
+nav{
+flex-direction:column;
+padding:20px;
+}
+
+nav ul{
+flex-direction:column;
+margin-top:20px;
+}
+
+nav ul li{
+margin:10px 0;
+}
+
+.hero{
+padding-left:20px;
+text-align:center;
+}
+
+.hero-text h1{
+font-size:40px;
+}
+
+.hero-text p{
+font-size:18px;
+}
+
+.about{
+padding:40px 20px;
+}
+
+.about img{
+width:100%;
+max-width:350px;
+}
+
+.contact-form{
+width:100%;
+}
+
+.gallery-box{
+width:100%;
+max-width:350px;
+}
+
+.card{
+width:100%;
+max-width:320px;
+}
+
+}
+</style> </head> <body> <!-- NAVBAR --> <nav> <div class="logo">Coffee Time</div> <ul> <li><a href="CoffeeWebsite.html">Home</a></li> <li><a href="menu.html">Menu</a></li> <li><a href="about.html">About</a></li> <li><a href="gallery.html">Gallery</a></li> <li><a href="contact.html">Contact</a></li> </ul> </nav> <!-- ABOUT SECTION --> <section class="about"> <h1>About Our Coffee Shop ☕</h1> <div class="about-container"> <img src="coffeeinterior.jpg"> <div class="about-text"> <h2>Fresh Coffee & Cozy Place</h2> <p> We serve fresh and organic coffee made with love. Our coffee shop provides a peaceful and relaxing environment where people enjoy premium coffee, delicious taste, and warm moments with friends. </p> </div> </div> <!-- FEATURES --> <div class="features"> <div class="feature-box"> <h3>Fresh Beans</h3> <p> We use high quality fresh coffee beans for rich taste. </p> </div> <div class="feature-box"> <h3>Fast Service</h3> <p> Quick and friendly service for every customer. </p> </div> <div class="feature-box"> <h3>Cozy Place</h3> <p> Comfortable environment for coffee lovers. </p> </div> </div> </section> <!-- FOOTER --> <footer> <p>© 2026 Coffee Time | Designed by Kanza</p> </footer> </body> </html>
